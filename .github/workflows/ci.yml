@@ -195,6 +195,7 @@ jobs:
         render_markdown "results/test.vscode.md" "results/test-report.html" "dbLinter Test Report"
 
     - name: Publish Test Results (EnricoMi)
+      id: enricomi
       uses: EnricoMi/publish-unit-test-result-action@v2
       if: (!cancelled())
       with:
@@ -238,10 +239,31 @@ jobs:
     - name: Setup GitHub Pages
       uses: actions/configure-pages@v6
 
+    - name: Create redirect pages to this run
+      env:
+        RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        JOB_ID: ${{ job.check_run_id }}
+        ENRICOMI_JSON: ${{ steps.enricomi.outputs.json }}
+      run: |
+        redirect() {
+          echo "<!DOCTYPE html><meta charset=\"utf-8\"><script>location.replace('$2' + location.hash)</script><a href=\"$2\">$2</a>" > "results/$1"
+          echo "results/$1 -> $2"
+        }
+        ENRICOMI_URL=$(jq -r '.check_url // empty' <<< "$ENRICOMI_JSON" 2>/dev/null || true)
+        redirect run.html      "$RUN_URL"
+        redirect dorny.html    "$RUN_URL#summary-$JOB_ID"
+        redirect enricomi.html "${ENRICOMI_URL:-$RUN_URL}"
+
     - name: Upload to GitHub Pages
       uses: actions/upload-pages-artifact@v5
       with:
         path: results
+
+    - name: Wait for github-pages artifact to become visible
+      # deploy-pages occasionally fails with 'No artifacts named "github-pages" were found'
+      # when it runs immediately after the upload, because the artifacts API is not yet
+      # up to date. A short pause avoids this race condition.
+      run: sleep 10
 
     - name: Deploy to GitHub Pages
       uses: actions/deploy-pages@v5
