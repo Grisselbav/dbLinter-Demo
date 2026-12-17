@@ -1,10 +1,10 @@
 -- Core G-3130: Try to use ANSI SQL-92 join syntax.
 
-select e.employee_id,
-       e.last_name,
-       e.first_name,
-       d.department_name
-  from employees e,
-       departments d
- where e.department_id = d.department_id
-   and extract(month from e.hire_date) = extract(month from sysdate);
+select emp.employee_id,
+       emp.last_name,
+       emp.first_name,
+       dept.department_name
+  from employees emp,
+       departments dept
+ where emp.department_id = dept.department_id
+   and extract(month from emp.hire_date) = extract(month from sysdate);

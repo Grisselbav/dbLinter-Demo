@@ -15,9 +15,11 @@ begin
    <<for_loop>>
    for i in co_lower_bound..co_upper_bound
    loop
-      sys.dbms_output.put_line(l_row
-                               || co_delimiter
-                               || l_value);
+      sys.dbms_output.put_line(
+         l_row
+         || co_delimiter
+         || l_value
+      );
       l_row   := l_row + co_row_incr;
       l_value := l_value + co_value_incr;
    end loop for_loop;

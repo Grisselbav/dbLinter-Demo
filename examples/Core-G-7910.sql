@@ -9,8 +9,8 @@ create or replace package body my_package is
       commit;
 
       return 'select level as row_sequence
-             from dual
-          connect by level <= in_num_rows';
+                from dual
+              connect by level <= in_num_rows';
    end row_generator;
 end my_package;
 /
