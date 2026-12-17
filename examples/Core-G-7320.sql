@@ -7,7 +7,7 @@ create or replace package body my_package is
    begin
       <<mod7_loop>>
       loop
-         if mod(l_idx,co_modulo) = 0 then
+         if mod(l_idx, co_modulo) = 0 then
             return;
          end if;
 

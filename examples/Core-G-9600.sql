@@ -32,4 +32,4 @@ Total hints for statement: 1
 
    3 -  SEL$58A6D7F6 / E@SEL$1
            -  full(e)
-*/
+ */

@@ -8,9 +8,9 @@ begin
    )
    loop
       employee_api.calculate_raise_by_seniority(
-         id_in       => r_employee.id
-        ,salary_in   => r_employee.salary
-        ,hiredate_in => r_employee.hiredate
+         id_in       => r_employee.id,
+         salary_in   => r_employee.salary,
+         hiredate_in => r_employee.hiredate
       );
    end loop raise_salary;
 end;

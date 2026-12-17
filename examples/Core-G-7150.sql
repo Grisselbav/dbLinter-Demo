@@ -2,8 +2,8 @@
 
 create or replace package body department_api is
    function name_by_id( -- @dbLinter ignore(G-7460) non-deterministic function
-      in_department_id in integer
-     ,in_manager       in employees%rowtype
+      in_department_id in integer,
+      in_manager       in employees%rowtype
    )
       return departments.department_name%type is
       co_department_id  constant departments.department_id%type := in_department_id;

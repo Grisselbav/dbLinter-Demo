@@ -8,7 +8,7 @@ declare -- raises no_data_found when processing 2nd record
    co_mcewen      constant integer := 158;
    co_index_matos constant integer := 2;
 begin
-   t_employees := t_employee_type(co_rogers,co_matos,co_mcewen);
+   t_employees := t_employee_type(co_rogers, co_matos, co_mcewen);
    t_employees.delete(co_index_matos);
 
    if t_employees is not null then

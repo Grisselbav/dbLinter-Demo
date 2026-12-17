@@ -2,5 +2,5 @@
 
 create table departements (
    numéro_de_département number
-   -- ...
+-- ...
 );

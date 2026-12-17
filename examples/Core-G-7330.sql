@@ -2,8 +2,8 @@
 
 create or replace package body my_package is
    procedure greet(
-      in_name      in  varchar2
-     ,out_greeting out varchar2
+      in_name      in  varchar2,
+      out_greeting out varchar2
    ) is
       l_message types_up.text;
       co_name   constant employees.first_name := in_name;

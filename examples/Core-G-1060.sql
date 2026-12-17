@@ -2,15 +2,15 @@
 
 begin
    insert into employees_log (
-      employee_id
-     ,last_name
-     ,first_name
-     ,rid
+      employee_id,
+      last_name,
+      first_name,
+      rid
    )
-   select employee_id
-         ,last_name
-         ,first_name
-         ,rowid
+   select employee_id,
+          last_name,
+          first_name,
+          rowid
      from employees;
 end;
 /

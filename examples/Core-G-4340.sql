@@ -9,7 +9,7 @@ declare
    co_increment  constant simple_integer := 1;
    i             pls_integer;
 begin
-   t_employees := t_employee_type(co_himuro,co_livingston);
+   t_employees := t_employee_type(co_himuro, co_livingston);
    i           := co_min_value;
 
    <<process_employees>>

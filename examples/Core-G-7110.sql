@@ -4,6 +4,6 @@ declare
    r_employee employees%rowtype;
    co_id      constant employees.employee_id%type := 107;
 begin
-   employee_api.employee_by_id(r_employee,co_id);
+   employee_api.employee_by_id(r_employee, co_id);
 end;
 /

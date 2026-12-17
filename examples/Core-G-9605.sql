@@ -19,4 +19,4 @@ Total hints for statement: 1 (E - Syntax error (1))
 
    1 -  SEL$1
          E -  table_stats
-*/
+ */

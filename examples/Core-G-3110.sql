@@ -5,10 +5,10 @@ create or replace package body dept_api is
    begin
       insert into departments
       values (
-         departments_seq.nextval
-        ,in_dept_row.department_name
-        ,in_dept_row.manager_id
-        ,in_dept_row.location_id
+         departments_seq.nextval,
+         in_dept_row.department_name,
+         in_dept_row.manager_id,
+         in_dept_row.location_id
       );
    end ins_dept;
 end dept_api;

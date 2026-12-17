@@ -2,8 +2,8 @@
 
 create or replace package body employee_api is
    procedure set_dob(
-      in_employee_id in employees.employee_id%type
-     ,in_dob_str     in varchar2
+      in_employee_id in employees.employee_id%type,
+      in_dob_str     in varchar2
    ) is
       co_employee_id constant employees.employee_id%type := in_employee_id;
       co_dob_str     constant type_up.date_string        := in_dob_str;

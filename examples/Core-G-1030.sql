@@ -2,9 +2,9 @@
 
 create or replace package body my_package is
    procedure my_proc is
-      l_last_name      employees.last_name%type;
-      l_first_name     employees.first_name%type;
-      e_good           exception;
+      l_last_name  employees.last_name%type;
+      l_first_name employees.first_name%type;
+      e_good       exception;
    begin
       select e.last_name
         into l_last_name

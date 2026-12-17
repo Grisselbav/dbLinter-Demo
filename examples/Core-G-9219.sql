@@ -2,7 +2,7 @@
 
 create or replace type dept_ot force as object (
    departement_id number
-   -- ...
+-- ...
 );
 /
 

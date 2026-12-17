@@ -3,6 +3,6 @@
 declare
    co_invalid_emp_text constant types_up.text := 'Invalid employee_id';
 begin
-   raise_application_error(-20501,co_invalid_emp_text);
+   raise_application_error(-20501, co_invalid_emp_text);
 end;
 /

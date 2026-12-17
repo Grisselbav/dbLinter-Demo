@@ -3,7 +3,7 @@
 declare
    l_employee_found boolean := false;
    cursor c_employees is
-      select employee_id,last_name
+      select employee_id, last_name
         from employees;
 begin
    <<check_employees>>

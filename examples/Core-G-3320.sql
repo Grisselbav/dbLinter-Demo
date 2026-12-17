@@ -10,21 +10,22 @@ declare
 begin
    <<create_headers>>
    loop
-      insert into headers (id,text)
+      insert into headers (id, text)
       values (
-         l_counter,co_number
+         l_counter,
+         co_number
          || co_space
          || l_counter
       );
 
-      insert into lines (header_id,line_no,text)
-      select l_counter
-            ,rownum
-            ,co_line
+      insert into lines (header_id, line_no, text)
+      select l_counter,
+             rownum,
+             co_line
              || co_space
              || rownum
         from dual
-     connect by level <= co_max_level;
+      connect by level <= co_max_level;
 
       commit;
       l_counter := l_counter + 1;

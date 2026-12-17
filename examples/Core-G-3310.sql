@@ -8,7 +8,7 @@ declare
 begin
    <<new_orders>>
    for r_order in (
-      select o.order_id,o.customer_id
+      select o.order_id, o.customer_id
         from orders o
        where o.order_status = co_status_new
    )
@@ -19,7 +19,7 @@ begin
          set ol.discount = l_discount
        where ol.order_id = r_order.order_id;
 
-      l_counter  := l_counter + 1;
+      l_counter := l_counter + 1;
       if l_counter = co_commit_interval then
          commit;
          l_counter := 0;

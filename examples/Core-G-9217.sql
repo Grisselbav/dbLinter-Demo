@@ -2,6 +2,6 @@
 
 create or replace type dept as object (
    department_id number
-   -- ...
+-- ...
 );
 /

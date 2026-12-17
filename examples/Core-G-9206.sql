@@ -8,6 +8,6 @@ create table parent (
 
 create table child (
    -- ...
-   parent_id  raw(16) not null,
+   parent_id raw(16) not null,
    constraint child_parent foreign key (parent_id) references parent
 );

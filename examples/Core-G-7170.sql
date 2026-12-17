@@ -4,8 +4,8 @@ declare
    l_employee  employees.employee_id%type;
    l_salary_id employees.salary%type;
    procedure fetch_salary_by_id(
-      io_employee_id in out employees.employee_id%type
-     ,io_salary      in out employees.salary%type
+      io_employee_id in out employees.employee_id%type,
+      io_salary      in out employees.salary%type
    ) is
    begin
       select salary

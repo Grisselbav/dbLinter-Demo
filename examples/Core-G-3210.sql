@@ -5,9 +5,7 @@ declare
    co_increase      constant employees.salary%type          := 0.1;
    co_department_id constant departments.department_id%type := 10;
 begin
-   t_employee_ids := employee_api.employee_ids_by_department(
-                        id_in => co_department_id
-                     );
+   t_employee_ids := employee_api.employee_ids_by_department(id_in => co_department_id);
    <<process_employees>>
    for i in 1..t_employee_ids.count()
    loop

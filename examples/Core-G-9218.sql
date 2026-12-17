@@ -2,6 +2,6 @@
 
 create or replace type dept_ot as object (
    département_id number
-   -- ...
+-- ...
 );
 /

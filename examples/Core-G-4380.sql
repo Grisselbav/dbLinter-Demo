@@ -13,14 +13,14 @@ begin
    <<outerloop>>
    loop
       l_innerlp := co_init_loop;
-      l_outerlp := nvl(l_outerlp,co_init_loop) + co_increment;
+      l_outerlp := nvl(l_outerlp, co_init_loop) + co_increment;
       <<innerloop>>
       loop
-         l_innerlp := nvl(l_innerlp,co_init_loop) + co_increment;
+         l_innerlp := nvl(l_innerlp, co_init_loop) + co_increment;
          sys.dbms_output.put_line(co_outer_text
-            || l_outerlp
-            || co_inner_text
-            || l_innerlp);
+                                  || l_outerlp
+                                  || co_inner_text
+                                  || l_innerlp);
 
          exit when l_innerlp = co_exit_value;
       end loop innerloop;

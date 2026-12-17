@@ -20,7 +20,7 @@ create or replace package body my_package is
          <<check_pw_char>>
          for j in co_lower_bound..l_len_pw
          loop
-            if substr(co_password,j,1) = substr(co_digitarray,i,1) then
+            if substr(co_password, j, 1) = substr(co_digitarray, i, 1) then
                l_isdigit := true;
                goto check_other_things;
             end if;
@@ -31,7 +31,7 @@ create or replace package body my_package is
       null;
 
       if not l_isdigit then
-         raise_application_error(co_errno,co_errmsg);
+         raise_application_error(co_errno, co_errmsg);
       end if;
    end password_check;
 end my_package;

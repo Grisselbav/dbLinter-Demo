@@ -1,7 +1,7 @@
 -- Core G-9601: Never use unknown hints.
 
 insert --+ nologging append
-  into sales_hist
+   into sales_hist
 select * from sales;
 
 select * from dbms_xplan.display_cursor(format => 'basic');
@@ -15,4 +15,4 @@ select * from dbms_xplan.display_cursor(format => 'basic');
 |   2 |   PARTITION RANGE ALL    |            |
 |   3 |    TABLE ACCESS FULL     | SALES      |
 -----------------------------------------------
-*/
+ */

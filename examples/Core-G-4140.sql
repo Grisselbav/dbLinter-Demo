@@ -16,7 +16,8 @@ create or replace package body employee_api as
    begin
       delete from employees
        where employee_id = co_employee_id
-   returning department_id into l_dept_id;
+      returning department_id
+        into l_dept_id;
 
       process_dept(in_dept_id => l_dept_id);
 

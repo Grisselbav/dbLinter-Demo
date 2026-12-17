@@ -2,5 +2,5 @@
 
 create table départements (
    deptno number
-   -- ...
+-- ...
 );

@@ -2,8 +2,8 @@
 
 create or replace package body my_package is
    function my_function(
-      in_from in pls_integer
-     ,in_to   in pls_integer
+      in_from in pls_integer,
+      in_to   in pls_integer
    ) return pls_integer
       deterministic
    is

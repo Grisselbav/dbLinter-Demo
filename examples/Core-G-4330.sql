@@ -2,7 +2,7 @@
 
 declare
    cursor c_employees is
-      select employee_id,last_name
+      select employee_id, last_name
         from employees;
    r_employee c_employees%rowtype;
 begin
