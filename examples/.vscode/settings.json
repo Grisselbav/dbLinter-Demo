@@ -1,4 +1,5 @@
 {
     "dblinter.logLevel": "Info",
-    "editor.wordWrapColumn": 240
+    "editor.wordWrapColumn": 240,
+    "terminal.integrated.stickyScroll.enabled": false
 }
