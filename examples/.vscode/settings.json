@@ -1,3 +1,4 @@
 {
-    "dblinter.logLevel": "Info"
+    "dblinter.logLevel": "Info",
+    "editor.wordWrapColumn": 240
 }
