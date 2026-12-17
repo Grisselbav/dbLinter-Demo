@@ -1,0 +1,21 @@
+// Core A-0970: Never place branches after an unconditional branch.
+
+page 10 (
+    // ...
+    branch (
+        name: Go Home
+        execution {
+            sequence: 10
+        }
+        // no condition -> always fires
+        // ...
+    )
+
+    branch (
+        name: Go Home 2
+        execution {
+            sequence: 20
+        }
+        // ...
+    )
+)

@@ -1,6 +1,6 @@
-// Core A-1010: Never allow application pages within an HTML frame.
+// Core A-0770: Never allow application pages within an HTML frame.
 
-app demo (
+app DEMO (
     security {
         embedInFrames: allow
     }

@@ -1,0 +1,22 @@
+// Core A-3070: Try to define a default value for Interactive Grid checkbox and switch columns.
+
+page 10 (
+    // ...
+    region orders (
+        name: Orders
+        // ...
+        advanced {
+            htmlDomId: orders
+        }
+
+        column IS_PAID (
+            type: checkbox
+            // ...
+            // no default
+        )
+
+        edit {
+            enabled: true
+        }
+    )
+)

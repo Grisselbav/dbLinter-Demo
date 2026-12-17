@@ -1,0 +1,6 @@
+// Core A-1140: Try to assign pages to a page group.
+
+page 10 (
+    // ...
+    // no pageGroup
+)

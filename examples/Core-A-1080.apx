@@ -1,0 +1,9 @@
+// Core A-1080: Avoid defining CSS inline at page level.
+
+page 10 (
+    name: Orders
+    // ...
+    css {
+        inline: .t-Button--hot { background-color: #b00; }
+    }
+)

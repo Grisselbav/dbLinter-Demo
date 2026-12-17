@@ -1,0 +1,8 @@
+// Core A-0980: Try to set the compatibility mode to the latest version.
+
+app CUSTOMERS (
+    // ...
+    runtime {
+        compatibilityMode: 24.2
+    }
+)

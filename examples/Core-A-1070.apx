@@ -1,0 +1,17 @@
+// Core A-1070: Always reload pages with editable Interactive Grids only for success.
+
+page 10 (
+    // ...
+    advanced {
+        reloadOnSubmit: always
+    }
+
+    region orders (
+        name: Orders
+        type: interactiveGrid
+        // ...
+        edit {
+            enabled: true
+        }
+    )
+)

@@ -1,0 +1,13 @@
+// Core A-1390: Avoid buttons defined by dynamic action without a dynamic action.
+
+page 10 (
+    // ...
+    button refresh (
+        buttonName: REFRESH
+        label: Refresh
+        // ...
+        behavior {
+            action: definedByDynamicAction
+        }
+    )
+)

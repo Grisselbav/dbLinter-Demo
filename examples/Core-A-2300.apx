@@ -1,0 +1,12 @@
+// Core A-2300: Never use the HTML (Unsafe) format on Display-Only items.
+
+page 10 (
+    // ...
+    pageItem P10_DESCRIPTION (
+        type: displayOnly
+        settings {
+            format: htmlUnsafe
+        }
+        // ...
+    )
+)

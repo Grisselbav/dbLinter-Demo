@@ -1,0 +1,31 @@
+// Core A-1250: Avoid components with the condition type "Never".
+
+page 10 (
+    // ...
+    region second (
+        name: Second
+        type: staticContent
+        // ...
+        serverSideCondition {
+            type: never
+        }
+    )
+
+    process do-work (
+        name: Do Work
+        type: executeCode
+        // ...
+        serverSideCondition {
+            type: never
+        }
+    )
+
+    button save (
+        buttonName: SAVE
+        label: Save
+        // ...
+        serverSideCondition {
+            type: never
+        }
+    )
+)

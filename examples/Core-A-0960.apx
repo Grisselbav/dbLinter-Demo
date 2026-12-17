@@ -1,0 +1,10 @@
+// Core A-0960: Try to give modal dialogs a Cancel button.
+
+page 10 (
+    // ...
+    appearance {
+        pageMode: modalDialog
+        dialogTemplate: @/modal-dialog // or @/drawer
+    }
+    // no button with a Cancel Dialog / Close Dialog dynamic action
+)

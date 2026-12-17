@@ -1,0 +1,5 @@
+// Core A-1750: Avoid static lists without entries.
+
+list order-actions (
+    name: Order Actions
+)

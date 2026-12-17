@@ -1,0 +1,10 @@
+// Core A-2430: Avoid page items without a label template.
+
+page 10 (
+    // ...
+    pageItem P10_NAME (
+        type: textField
+        // ...
+        // no appearance.template
+    )
+)

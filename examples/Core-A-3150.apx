@@ -1,0 +1,50 @@
+// Core A-3150: Avoid a null entry on required LOV items and Interactive Grid columns.
+
+page 10 (
+    // ...
+    region orders (
+        name: Orders
+        // ...
+        advanced {
+            htmlDomId: orders
+        }
+
+        column STATUS (
+            type: selectList
+            // ...
+            lov {
+                type: sharedComponent
+                lov: @order-status
+                // no displayNullValue: defaults to true
+            }
+            validation {
+                valueRequired: true
+            }
+        )
+
+        edit {
+            enabled: true
+        }
+    )
+
+    region order-form (
+        name: Order
+        // ...
+    )
+
+    pageItem P10_STATUS (
+        type: selectList
+        layout {
+            region: @order-form
+            // ...
+        }
+        lov {
+            type: sharedComponent
+            lov: @order-status
+            // no displayNullValue: defaults to true
+        }
+        validation {
+            valueRequired: true
+        }
+    )
+)

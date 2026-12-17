@@ -1,0 +1,24 @@
+// Core A-1120: Always define an icon for buttons using an icon template.
+
+page 10 (
+    // ...
+    button save (
+        buttonName: SAVE
+        label: Save
+        // ...
+        appearance {
+            buttonTemplate: @/text-with-icon
+            // no icon
+        }
+    )
+
+    button close (
+        buttonName: CLOSE
+        label: Close
+        // ...
+        appearance {
+            buttonTemplate: @/icon
+            // no icon
+        }
+    )
+)

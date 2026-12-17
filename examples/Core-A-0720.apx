@@ -1,0 +1,8 @@
+// Core A-0720: Always enable Page Access Protection.
+
+page 1 (
+    // ...
+    security {
+        pageAccessProtection: unrestricted
+    }
+)

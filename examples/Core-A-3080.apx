@@ -1,0 +1,24 @@
+// Core A-3080: Avoid making Interactive Grid columns read-only with CSS only.
+
+page 10 (
+    // ...
+    region orders (
+        name: Orders
+        // ...
+        advanced {
+            htmlDomId: orders
+        }
+
+        column TOTAL (
+            type: numberField
+            // ...
+            source {
+                databaseColumn: TOTAL
+                dataType: number
+            }
+            appearance {
+                cssClasses: is-readonly
+            }
+        )
+    )
+)

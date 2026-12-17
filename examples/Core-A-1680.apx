@@ -1,0 +1,48 @@
+// Core A-1680: Always define an ordering for reporting regions.
+
+page 10 (
+    // ...
+    region customers (
+        name: Customers
+        type: classicReport
+        source {
+            location: localDatabase
+            type: sqlQuery
+            sqlQuery:
+                ```sql
+                select name, city from customers
+                ```
+        }
+        // ...
+    )
+
+    region orders (
+        name: Orders
+        type: interactiveGrid
+        // ...
+        savedReport primary (
+            visibility: primary
+            view {
+                default: grid
+            }
+            // no sort
+        )
+        // ...
+    )
+
+    region invoices (
+        name: Invoices
+        type: interactiveReport
+        source {
+            location: localDatabase
+            type: sqlQuery
+            sqlQuery: select id, amount from invoices
+        }
+        // ...
+        savedReport primary (
+            visibility: primaryDefault
+            // no sort
+        )
+        // ...
+    )
+)

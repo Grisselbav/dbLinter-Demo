@@ -1,0 +1,10 @@
+// Core A-0990: Always name buttons in uppercase.
+
+page 10 (
+    // ...
+    button save (
+        buttonName: Save
+        label: Save
+        // ...
+    )
+)

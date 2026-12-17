@@ -1,0 +1,15 @@
+// Core A-3190: Try to use a required label template for required page items.
+
+page 10 (
+    // ...
+    pageItem P10_EMAIL (
+        type: textField
+        // ...
+        appearance {
+            template: @/optional-floating
+        }
+        validation {
+            valueRequired: true
+        }
+    )
+)

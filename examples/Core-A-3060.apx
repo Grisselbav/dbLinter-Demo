@@ -1,0 +1,27 @@
+// Core A-3060: Always define a primary key column for editable Interactive Grids.
+
+page 10 (
+    // ...
+    region employees (
+        name: Employees
+        type: interactiveGrid
+        // ...
+        edit {
+            enabled: true
+            allowedOperations: [
+                add
+                update
+                delete
+            ]
+        }
+        // ...
+        column EMPLOYEE_ID (
+            // ...
+            source {
+                databaseColumn: EMPLOYEE_ID
+                dataType: number
+                // no primaryKey -> defaults to false
+            }
+        )
+    )
+)

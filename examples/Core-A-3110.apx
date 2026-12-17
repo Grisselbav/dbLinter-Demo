@@ -1,0 +1,31 @@
+// Core A-3110: Always define a primary key item for forms with a DML process.
+
+page 10 (
+    // ...
+    region customer (
+        name: Customer
+        type: form
+        // ...
+        advanced {
+            htmlDomId: customer
+        }
+    )
+
+    pageItem P10_CUSTOMER_ID (
+        type: hidden
+        // ...
+        source {
+            formRegion: @customer
+            column: CUSTOMER_ID
+            dataType: number
+            // no primaryKey
+        }
+    )
+
+    process save-customer (
+        name: Process form Customer
+        type: formAutoRowProcessing
+        formRegion: @customer
+        // ...
+    )
+)

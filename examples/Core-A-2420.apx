@@ -1,0 +1,11 @@
+// Core A-2420: Avoid regions without a template.
+
+page 10 (
+    // ...
+    region details (
+        name: Details
+        type: staticContent
+        // no appearance.template
+        // ...
+    )
+)

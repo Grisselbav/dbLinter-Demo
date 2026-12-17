@@ -1,0 +1,23 @@
+// Core A-3090: Never mark Interactive Grid columns with the is-readonly class as required.
+
+page 10 (
+    // ...
+    region orders (
+        name: Orders
+        // ...
+        advanced {
+            htmlDomId: orders
+        }
+
+        column CREATED_BY (
+            type: textField
+            // ...
+            appearance {
+                cssClasses: is-readonly
+            }
+            validation {
+                valueRequired: true
+            }
+        )
+    )
+)

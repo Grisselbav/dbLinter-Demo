@@ -1,0 +1,8 @@
+// Core A-1130: Always follow naming conventions for page items.
+
+page 3 (
+    // ...
+    pageItem FOLDER_NAME (
+        // ...
+    )
+)

@@ -1,0 +1,12 @@
+// Core A-1100: Try to keep hidden page items protected.
+
+page 10 (
+    // ...
+    pageItem P10_PRICE (
+        type: hidden
+        settings {
+            valueProtected: false
+        }
+        // ...
+    )
+)

@@ -1,0 +1,11 @@
+// Core A-0700: Always enable Session State Protection at the application level.
+
+app CUSTOMERS (
+    name: Customers
+    // ...
+    sessionStateProtection {
+        enabled: false
+        checksumSalt: 9D0...
+    }
+    // ...
+)

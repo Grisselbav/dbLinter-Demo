@@ -1,0 +1,32 @@
+// Core A-3130: Always define a primary key column for master Interactive Grids.
+
+page 10 (
+    // ...
+    region customers (
+        name: Customers
+        type: interactiveGrid
+        // ...
+        advanced {
+            htmlDomId: customers
+        }
+
+        column CUSTOMER_ID (
+            type: hidden
+            // ...
+            source {
+                databaseColumn: CUSTOMER_ID
+                dataType: number
+                // no primaryKey
+            }
+        )
+    )
+
+    region orders (
+        name: Orders
+        type: interactiveGrid
+        // ...
+        masterDetail {
+            masterRegion: @customers
+        }
+    )
+)

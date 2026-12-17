@@ -1,0 +1,13 @@
+// Core A-1400: Never keep the default name New for components.
+
+page 10 (
+    // ...
+    pageItem P10_NEW (
+        type: textField
+        // ...
+    )
+    region details (
+        name: New
+        // ...
+    )
+)

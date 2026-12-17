@@ -1,0 +1,18 @@
+// Core A-3220: Avoid regions in the dialogs position without a dialog template.
+
+page 10 (
+    // ...
+    region edit-customer (
+        name: Edit customer
+        type: staticContent
+        layout {
+            slot: dialogsDrawersAndPopups
+        }
+        appearance {
+            template: @/standard
+        }
+        advanced {
+            htmlDomId: edit-customer
+        }
+    )
+)

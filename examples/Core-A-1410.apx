@@ -1,0 +1,10 @@
+// Core A-1410: Never set session lifetime or idle time to 0 (unlimited).
+
+app CUSTOMERS (
+    // ...
+    sessionManagement {
+        maxSessionLength: 0
+        maxSessionIdleTime: 0
+    }
+    // ...
+)

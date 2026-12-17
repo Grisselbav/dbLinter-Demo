@@ -1,0 +1,11 @@
+// Core A-1340: Avoid pages without an authorization scheme.
+
+page 1 (
+    name: Home
+    // ...
+    security {
+        // absence of authentication → defaults to private
+        // absence of authorizationScheme
+    }
+    // ...
+)

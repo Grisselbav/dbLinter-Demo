@@ -1,0 +1,26 @@
+// Core A-3100: Avoid LOV items on single-column Interactive Grid primary keys.
+
+page 10 (
+    // ...
+    region order-lines (
+        name: Order lines
+        // ...
+        advanced {
+            htmlDomId: order-lines
+        }
+
+        column PRODUCT_CODE (
+            type: popupLov
+            // ...
+            source {
+                databaseColumn: PRODUCT_CODE
+                dataType: varchar2
+                primaryKey: true
+            }
+        )
+
+        edit {
+            enabled: true
+        }
+    )
+)

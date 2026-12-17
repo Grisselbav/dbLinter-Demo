@@ -1,0 +1,24 @@
+// Core A-1860: Avoid NOT NULL validations; use the item's Value Required setting.
+
+page 10 (
+    // ...
+    pageItem P10_NAME (
+        type: textField
+        // ...
+    )
+
+    validation p10-name-required (
+        name: P10_NAME must be entered
+        execution {
+            sequence: 10
+        }
+        validation {
+            type: itemIsNotNull
+            item: P10_NAME
+        }
+        error {
+            errorMessage: Name is required
+            associatedItem: @P10_NAME
+        }
+    )
+)

@@ -1,0 +1,6 @@
+// Core A-1060: Try to assign applications to an application group.
+
+app CUSTOMERS (
+    // ...
+    // no applicationGroup
+)

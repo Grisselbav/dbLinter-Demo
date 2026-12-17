@@ -1,0 +1,11 @@
+// Core A-3160: Try to give regions an HTML DOM ID.
+
+page 10 (
+    // ...
+    region orders (
+        name: Orders
+        type: staticContent
+        // ...
+        // no htmlDomId
+    )
+)

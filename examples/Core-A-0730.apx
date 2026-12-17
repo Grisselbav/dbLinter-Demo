@@ -1,0 +1,6 @@
+// Core A-0730: Always give an alias to pages.
+
+page 1 (
+    name: Home
+    // ...
+)
